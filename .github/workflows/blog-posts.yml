@@ -1,0 +1,24 @@
+name: Update blog posts in README
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  blog-posts-workflow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Fetch latest blog posts from t13ka.ru RSS
+        uses: gautamkrishnar/blog-post-workflow@latest
+        with:
+          feedList: "https://t13ka.ru/en/rss.xml"
+          maxPostCount: "5"

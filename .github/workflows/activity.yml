@@ -2,8 +2,12 @@ name: Update Recent GitHub Activity
 
 on:
   schedule:
-    - cron: "0 */6 * * *"  # Runs every 6 hours
+    - cron: "0 */6 * * *"
   workflow_dispatch:
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -12,14 +16,13 @@ jobs:
   update-readme:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-
     steps:
       - uses: actions/checkout@v4
-      
+
       - name: Update README with recent activity
-        uses: jamesgeorge007/github-activity-readme@master
+        uses: Readme-Workflows/recent-activity@main
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
-          COMMIT_MSG: "📝 Update recent GitHub activity"
+          EVENT_TYPES: PushEvent,IssuesEvent,PullRequestEvent,CreateEvent,ReleaseEvent,WatchEvent,ForkEvent
           MAX_LINES: 5
