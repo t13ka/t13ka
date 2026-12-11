@@ -1,0 +1,10 @@
+# Configuration for Readme-Workflows/recent-activity (v2)
+# Docs: https://github.com/Readme-Workflows/recent-activity/blob/main/docs/Configuration.md
+settings:
+  max_lines: 5
+  commit_msg: "⚡ Update README with recent activity"
+  readme_file: "./README.md"
+  date:
+    timezone: "UTC"
+    text: "Last Updated: {DATE}"
+    format: "dddd, mmmm dS, yyyy, h:MM:ss TT"
