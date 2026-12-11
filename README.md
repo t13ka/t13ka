@@ -171,6 +171,7 @@
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Agentic Blockchain Systems: Collaboration, Trust, and Parallel Semantics](https://t13ka.ru/en/blog/agentic-blockchain-collaboration-and-parallel-semantics)
 - [LLMs in production: where the real work is](https://t13ka.ru/en/blog/llm-in-production)
 <!-- BLOG-POST-LIST:END -->
 
