@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: profile-assets
+  group: blog-posts-assets
   cancel-in-progress: false
 
 permissions:

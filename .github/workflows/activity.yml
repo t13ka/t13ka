@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: profile-assets
+  group: recent-activity-assets
   cancel-in-progress: false
 
 permissions:

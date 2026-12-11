@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: profile-assets
+  group: profile-3d-assets
   cancel-in-progress: false
 
 permissions:
