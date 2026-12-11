@@ -180,10 +180,11 @@
 
 ---
 
-## 💬 Quote of the Day
+## 💬 Quote
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random dev quote" />
+  <i>“Architecture is the thoughtful making of space.”</i><br/>
+  — Louis Kahn
 </p>
 
 ---
